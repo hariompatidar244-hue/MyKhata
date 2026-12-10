@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+client/.env
+server/.env
+
+# Build outputs
+client/dist/
+dist/
+
+# Logs & local MongoDB test data
+*.log
+.mongodb-data/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
